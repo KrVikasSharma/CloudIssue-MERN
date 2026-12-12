@@ -20,3 +20,6 @@ coverage/
 .vscode/
 .DS_Store
 Thumbs.db
+
+# Local Code0 metadata
+.code0/
